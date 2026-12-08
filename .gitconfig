@@ -1,0 +1,6 @@
+[user]
+	name = Tomasz Silva
+	email = fhfhdudvhge000@gmail.com
+[alias]
+	st = status -sb
+	co = checkout
